@@ -1,3 +1,7 @@
+## 0.1.1 - 2026-12-02
+
+- `mcp_bundle` `^0.4.16` (a whole number in an expression stays a whole number).
+
 ## 0.1.0 - 2026-07-04 - Initial release
 
 ### Added

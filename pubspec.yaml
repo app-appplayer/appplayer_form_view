@@ -1,6 +1,6 @@
 name: appplayer_form_view
 description: Read-only Flutter viewer for mcp_form documents — renders a FormDocument as the actual paper form (styles, tables, images), with block tagging for LLM coordinate scans, tap-to-inspect callbacks, and PNG capture.
-version: 0.1.0
+version: 0.1.1
 homepage: https://app-appplayer.github.io/makemind
 repository: https://github.com/app-appplayer/appplayer_form_view
 
@@ -11,7 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  mcp_bundle: ^0.4.5
+  mcp_bundle: ^0.4.16
   path: ^1.9.0
 
 dev_dependencies:
